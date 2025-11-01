@@ -1,0 +1,6 @@
+body{ margin:0; font-family: Inter, system-ui, Arial; background: #071023; color:#dfe; }
+.center{ display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; gap:12px; }
+input{ padding:8px; border-radius:6px; border:1px solid #244; background:#0b1b2a; color:#fff; }
+button{ padding:8px 12px; border-radius:6px; background:#0b84ff; color:#fff; border:none; cursor:pointer; }
+.header{ display:flex; justify-content:space-between; padding:16px; background:linear-gradient(90deg,#071023,#081a2b); }
+.panel{ padding:20px; }
